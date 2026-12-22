@@ -155,3 +155,4 @@ footer{background:#fff;padding:88px var(--pad) 120px}footer .in{display:grid;gri
 .with{margin:28px 0 0;color:var(--mut)}.with a{color:var(--ink);font-weight:700;text-underline-offset:4px}.pn{margin:0 0 12px;font:600 clamp(28px,3.2vw,44px)/1.15 var(--head);letter-spacing:-.03em}.pn a{color:var(--ink);text-decoration-thickness:3px;text-decoration-color:var(--y);text-underline-offset:8px}
 .yrs b{display:block;font:600 clamp(60px,9vw,128px)/1 var(--head);letter-spacing:-.05em;margin-bottom:14px}
 .yrs{font-size:clamp(24px,2.3vw,32px);line-height:1.2}
+.cov{display:block;justify-self:center;width:min(300px,78%);border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(60,45,0,.4)}.cov img{width:100%;height:auto;display:block}

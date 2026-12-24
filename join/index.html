@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Join the iO Alpha talent network</title>
-<meta name="description" content="Add your skills and resume to the iO Alpha talent network, and share it with friends anywhere in the world."><meta name="robots" content="noindex"><meta property="og:title" content="Join the iO Alpha talent network"><meta property="og:description" content="Add your skills and resume to the iO Alpha talent network, and share it with friends anywhere in the world."><meta property="og:url" content="https://www.ioalpha.io/join/"><meta property="og:image" content="https://www.ioalpha.io/og.png"><meta name="theme-color" content="#f5c518"><link rel="icon" type="image/png" href="/favicon.png">
+<meta name="description" content="Limited places: $1 for each approved profile, one per person. Add your skills and resume to the iO Alpha talent network, and share it with friends anywhere in the world."><meta name="robots" content="noindex"><meta property="og:title" content="Join the iO Alpha talent network and get $1"><meta property="og:description" content="Limited places: $1 for each approved profile, one per person. Add your skills and resume to the iO Alpha talent network, and share it with friends anywhere in the world."><meta property="og:url" content="https://www.ioalpha.io/join/"><meta property="og:image" content="https://www.ioalpha.io/join/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="theme-color" content="#f5c518"><link rel="icon" type="image/png" href="/favicon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap">
@@ -38,6 +38,7 @@ details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:12px 30px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:700 18px/1.2 var(--body);text-decoration:none;cursor:pointer}.btn:hover{background:#343a45}.btn[disabled]{opacity:.4;cursor:not-allowed}.btn.y{background:var(--y);color:var(--ink)}.btn.y:hover{background:#eab90a}
 .otp:empty{display:none}.small{min-height:46px;font-size:16px;padding:8px 22px}.good{color:var(--ok);font-weight:700}.enter{display:grid;gap:8px}.again{justify-self:start;border:0;background:none;padding:0;min-height:44px;font:600 15px var(--body);color:var(--ink);text-decoration:underline;cursor:pointer}.again:disabled{color:var(--mut);text-decoration:none}
 .gift{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:26px;padding:18px 22px;border-radius:20px;background:var(--ink);color:#fff;max-width:520px;font-size:16px;line-height:1.45}.gift b{font:800 46px/1 var(--head);letter-spacing:-.05em;color:var(--y)}.gift strong{display:block;font-size:18px}.gift.big b{font-size:72px}.gift.big strong{font-size:21px;line-height:1.3;margin-bottom:6px}
+.gift.lead{margin-top:clamp(26px,5vh,48px);padding:20px 24px}.gift.lead b{font-size:clamp(64px,6vw,88px)}.gift.lead strong{font:600 clamp(21px,1.8vw,26px)/1.15 var(--head);letter-spacing:-.03em;margin-bottom:6px}.gift.lead+h1{margin-top:clamp(26px,4vh,44px);font-size:clamp(32px,3.8vw,56px)}.gift.lead[hidden]+h1{margin-top:clamp(32px,7vh,84px);font-size:clamp(38px,4.6vw,68px)}
 #party{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 .trap{position:absolute;left:-9999px}
 .link{display:block;margin:28px 0 16px;padding:18px 20px;border-radius:16px;background:var(--paper);font-weight:700;overflow-wrap:anywhere}.row{display:flex;flex-wrap:wrap;gap:12px}
@@ -48,9 +49,9 @@ details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}
 <div class="page">
 <div class="side"><div class="stick">
  <a class="logo" href="https://www.ioalpha.io/"><i aria-hidden="true">α</i>iO Alpha</a>
+ <div class="gift lead" id="gift" hidden><b>$1</b><span><strong>Join and get 1 dollar.</strong> We check each profile, then pay every genuine one. One reward per person, while places last.</span></div>
  <h1>Good people know good people.</h1>
  <p>Join the iO Alpha talent network. Tell us what you do well, and we will contact you when work fits your skills.</p>
- <div class="gift" id="gift" hidden><b>$1</b><span><strong>Get 1 dollar for joining.</strong> We check every profile first, then pay genuine ones. One reward per person.</span></div>
  <svg class="net" viewBox="0 0 520 330" aria-hidden="true"><g fill="none" stroke="#0f1115" stroke-width="3"><path d="M95 95 240 170 400 80M240 170 385 255M240 170 105 265"/></g>
  <g fill="#fff"><circle cx="95" cy="95" r="56"/><circle cx="400" cy="80" r="66"/><circle cx="105" cy="265" r="50"/><circle cx="385" cy="255" r="58"/></g><circle cx="240" cy="170" r="72" fill="#0f1115"/>
  <g fill="#0f1115"><text x="95" y="100">Java</text><text x="400" y="85">Finance</text><text x="105" y="270">Design</text><text x="385" y="260">Testing</text></g><text x="240" y="177" fill="#f5c518" style="font-size:22px">SAP</text></svg>
@@ -186,9 +187,12 @@ function ready() {
   $('send').disabled = sending || left.length > 0; $('wait').textContent = left.length ? 'Verify your ' + left.join(' and ') + ' to continue.' : '';
 }
 $('employer').onchange = () => { $('other').hidden = $('employer').value !== 'Others'; mark('employer', ''); if (!$('other').hidden) $('other').focus(); };
-$('gift').hidden = !PREVIEW;
+let paid = false;
+const joinText = () => paid ? 'Join and claim my $1' : 'Join the network';
+function offer(on) { paid = on; $('gift').hidden = !on; if (!sending) $('send').textContent = joinText(); }
+offer(PREVIEW);
 // The Google script says whether phone codes and the reward are on.
-if (!PREVIEW) fetch(ENDPOINT).then(r => r.json()).then(o => { CHECKS.phone.turn(!!o.otp); $('gift').hidden = !o.reward; }).catch(() => {});
+if (!PREVIEW) fetch(ENDPOINT).then(r => r.json()).then(o => { CHECKS.phone.turn(!!o.otp); offer(!!o.reward); }).catch(() => {});
 const read = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = no; r.readAsDataURL(f); });
 
 $('f').onsubmit = async e => {
@@ -204,12 +208,12 @@ $('f').onsubmit = async e => {
     if (!out.ok) throw Object.assign(new Error(out.error), { shown: true });
     finish(out.id, out.reward);
   } catch (err) { $('fail').textContent = err.shown ? err.message : 'Your details were not sent. Check your connection and try again.'; $('fail').hidden = false; }
-  sending = false; ready(); send.textContent = 'Join the network';
+  sending = false; ready(); send.textContent = joinText();
 };
 function finish(id, reward) {
   const link = PAGE + '?ref=' + id, first = $('name').value.trim().split(/\s+/)[0];
   $('hi').textContent = (reward === 'In review' ? 'Hurray, ' : 'Thank you, ') + first + '!'; $('won').hidden = reward !== 'In review'; $('once').hidden = reward !== 'Repeat sign-up'; $('link').textContent = link;
-  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent('I joined the iO Alpha talent network. Add your skills and resume here, and share it with your friends: ' + link);
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent((paid ? 'Get $1 for joining the iO Alpha talent network! Add your skills and resume, and they pay once your profile is approved. Share it with your friends too: ' : 'I joined the iO Alpha talent network. Add your skills and resume here, and share it with your friends: ') + link);
   $('copy').onclick = async () => { try { await navigator.clipboard.writeText(link); $('copy').textContent = 'Link copied'; } catch { getSelection().selectAllChildren($('link')); } };
   $('f').reset(); skills.length = 0; drawSkills(); file.onchange(); ownCode = false; short(); $('other').hidden = $('visa-box').hidden = true; CHECKS.phone.reset(true); CHECKS.email.reset(true);
   $('ask').hidden = true; $('done').hidden = false; scrollTo(0, 0); $('hi').focus(); if (reward === 'In review') party();

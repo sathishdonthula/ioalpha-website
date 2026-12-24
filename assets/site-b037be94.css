@@ -161,3 +161,7 @@ footer{background:#fff;padding:88px var(--pad) 120px}footer .in{display:grid;gri
 .also{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-top:24px;padding:28px;border-radius:20px;background:var(--paper)}.also h3,.also p{margin:0}
 @media(max-width:1000px){.tools{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.also{grid-template-columns:minmax(0,1fr);gap:10px}}
 .pairs h2{margin:0 0 28px}
+.africa h2 span{white-space:nowrap}.africa h2 mark{display:inline-block;background:var(--ink);color:var(--y);border-radius:.16em;line-height:1;padding:.04em .13em .12em;margin-top:.12em}
+.africa video{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-top:clamp(36px,5vw,64px);border-radius:var(--r);background:#08080a;object-fit:cover}
+@media(max-width:760px){.africa .split{gap:20px}.africa video{aspect-ratio:9/16}}
+.africa .fine{margin-top:18px}

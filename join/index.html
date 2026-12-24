@@ -49,7 +49,7 @@ details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}
 <div class="page">
 <div class="side"><div class="stick">
  <a class="logo" href="https://www.ioalpha.io/"><i aria-hidden="true">α</i>iO Alpha</a>
- <div class="gift lead" id="gift" hidden><b>$1</b><span><strong>Join and get 1 dollar.</strong> We check each profile, then pay every genuine one. One reward per person, while places last.</span></div>
+ <div class="gift lead" id="gift"><b>$1</b><span><strong>Join and get 1 dollar.</strong> We check each profile, then pay every genuine one. One reward per person, while places last.</span></div>
  <h1>Good people know good people.</h1>
  <p>Join the iO Alpha talent network. Tell us what you do well, and we will contact you when work fits your skills.</p>
  <svg class="net" viewBox="0 0 520 330" aria-hidden="true"><g fill="none" stroke="#0f1115" stroke-width="3"><path d="M95 95 240 170 400 80M240 170 385 255M240 170 105 265"/></g>
@@ -190,9 +190,10 @@ $('employer').onchange = () => { $('other').hidden = $('employer').value !== 'Ot
 let paid = false;
 const joinText = () => paid ? 'Join and claim my $1' : 'Join the network';
 function offer(on) { paid = on; $('gift').hidden = !on; if (!sending) $('send').textContent = joinText(); }
-offer(PREVIEW);
+offer(true); // shown at once; the check below hides it when the places are used up
 // The Google script says whether phone codes and the reward are on.
-if (!PREVIEW) fetch(ENDPOINT).then(r => r.json()).then(o => { CHECKS.phone.turn(!!o.otp); offer(!!o.reward); }).catch(() => {});
+const ask = tries => fetch(ENDPOINT).then(r => r.json()).then(o => { CHECKS.phone.turn(!!o.otp); offer(!!o.reward); }).catch(() => { if (tries) setTimeout(ask, 3000, tries - 1); });
+if (!PREVIEW) ask(2);
 const read = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = no; r.readAsDataURL(f); });
 
 $('f').onsubmit = async e => {

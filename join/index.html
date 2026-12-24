@@ -17,6 +17,8 @@ h1,h2,p,ul,fieldset{margin:0;padding:0;border:0}ul{list-style:none}h1,h2{font-fa
 .logo i{font:800 25px/1 var(--head);display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--y);padding-bottom:4px}
 h1{font-size:clamp(38px,4.6vw,68px);line-height:1;letter-spacing:-.045em;margin:clamp(32px,7vh,84px) 0 20px}
 .side p{font-size:clamp(17px,1.35vw,20px);max-width:29em}
+.gain{display:grid;gap:10px;margin-top:22px;max-width:520px;line-height:1.4}.gain li{position:relative;padding-left:32px}.gain li::before{content:"";position:absolute;left:3px;top:.28em;width:15px;height:7px;border:solid var(--ink);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+@media(max-height:1080px){.net{display:none}}
 .net{margin-top:auto;padding-top:28px;width:100%;max-width:520px}.net text{font:700 15px var(--head);text-anchor:middle}
 main{padding:clamp(32px,5vw,72px) clamp(20px,5vw,84px) 80px;max-width:760px}
 h2{font-size:clamp(26px,2.4vw,34px);line-height:1.1;letter-spacing:-.03em}
@@ -51,7 +53,8 @@ details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}
  <a class="logo" href="https://www.ioalpha.io/"><i aria-hidden="true">α</i>iO Alpha</a>
  <div class="gift lead" id="gift"><b>$1</b><span><strong>Join and get 1 dollar.</strong> We check each profile, then pay every genuine one. One reward per person.</span></div>
  <h1>Good people know good people.</h1>
- <p>Join the iO Alpha talent network. Tell us what you do well, and we will contact you when work fits your skills.</p>
+ <p>Join the iO Alpha talent network. Tell us what you do well, and stay ready for the AI era.</p>
+ <ul class="gain"><li><b>New job openings</b> in the market, so you do not miss an opportunity</li><li><b>Where you stand</b> in your market</li><li><b>The latest innovations</b> in your field</li><li><b>Free webinars</b> to build new skills</li></ul>
  <svg class="net" viewBox="0 0 520 330" aria-hidden="true"><g fill="none" stroke="#0f1115" stroke-width="3"><path d="M95 95 240 170 400 80M240 170 385 255M240 170 105 265"/></g>
  <g fill="#fff"><circle cx="95" cy="95" r="56"/><circle cx="400" cy="80" r="66"/><circle cx="105" cy="265" r="50"/><circle cx="385" cy="255" r="58"/></g><circle cx="240" cy="170" r="72" fill="#0f1115"/>
  <g fill="#0f1115"><text x="95" y="100">Java</text><text x="400" y="85">Finance</text><text x="105" y="270">Design</text><text x="385" y="260">Testing</text></g><text x="240" y="177" fill="#f5c518" style="font-size:22px">SAP</text></svg>
@@ -78,7 +81,7 @@ details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}
   <div class="fld"><label for="resume">Your latest resume</label>
    <div class="drop" id="drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5M12.5 18v-6M9.8 14.5l2.7-2.7 2.7 2.7"/></svg><div><b id="fname">Choose your resume</b><span id="fsize">PDF or Word, up to 5 MB</span></div><input id="resume" type="file" accept=".pdf,.doc,.docx"></div></div>
   <div class="agree">
-   <div class="fld"><label class="tick" for="consent"><input type="checkbox" id="consent"><span><b>I agree</b> that iO Alpha may keep my details and resume, and contact me about work. I am 18 or older.</span></label></div>
+   <div class="fld"><label class="tick" for="consent"><input type="checkbox" id="consent"><span><b>I agree</b> that iO Alpha may keep my details and resume, and contact me about work, market updates and free webinars. I am 18 or older.</span></label></div>
    <label class="tick" for="share"><input type="checkbox" id="share"><span>iO Alpha may also share my profile with companies that are hiring. If you leave this empty, we will ask you each time.</span></label>
    <details><summary>How we use your details</summary><ul><li>iO Alpha Technologies uses them only to match you with work.</li><li>They are stored in a private Google account that only our team can open.</li><li>We do not sell them, and joining is free.</li><li>To see, correct or delete them, write to <a href="mailto:admin@ioalpha.io">admin@ioalpha.io</a>. You can change your mind at any time.</li></ul></details>
   </div>
@@ -101,7 +104,7 @@ details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}
 </main></div>
 <script>
 {
-const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyQfEu2h8uMXoBDEEs2vviAfWmpZyYHAhjkPiUV3PF6up4FK6tt114FCxw1bHCydoMSzw/exec', PREVIEW = '' === 'yes', PAGE = 'https://www.ioalpha.io/join/', WORDING = '2026-12-24';
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyQfEu2h8uMXoBDEEs2vviAfWmpZyYHAhjkPiUV3PF6up4FK6tt114FCxw1bHCydoMSzw/exec', PREVIEW = '' === 'yes', PAGE = 'https://www.ioalpha.io/join/', WORDING = '2026-12-24b';
 const CODES = 'AD376 AE971 AF93 AG1 AI1 AL355 AM374 AO244 AR54 AS1 AT43 AU61 AW297 AX358 AZ994 BA387 BB1 BD880 BE32 BF226 BG359 BH973 BI257 BJ229 BL590 BM1 BN673 BO591 BQ599 BR55 BS1 BT975 BW267 BY375 BZ501 CA1 CC61 CD243 CF236 CG242 CH41 CI225 CK682 CL56 CM237 CN86 CO57 CR506 CU53 CV238 CW599 CX61 CY357 CZ420 DE49 DJ253 DK45 DM1 DO1 DZ213 EC593 EE372 EG20 EH212 ER291 ES34 ET251 FI358 FJ679 FK500 FM691 FO298 FR33 GA241 GB44 GD1 GE995 GF594 GG44 GH233 GI350 GL299 GM220 GN224 GP590 GQ240 GR30 GT502 GU1 GW245 GY592 HK852 HN504 HR385 HT509 HU36 ID62 IE353 IL972 IM44 IN91 IO246 IQ964 IR98 IS354 IT39 JE44 JM1 JO962 JP81 KE254 KG996 KH855 KI686 KM269 KN1 KP850 KR82 KW965 KY1 KZ7 LA856 LB961 LC1 LI423 LK94 LR231 LS266 LT370 LU352 LV371 LY218 MA212 MC377 MD373 ME382 MF590 MG261 MH692 MK389 ML223 MM95 MN976 MO853 MP1 MQ596 MR222 MS1 MT356 MU230 MV960 MW265 MX52 MY60 MZ258 NA264 NC687 NE227 NF672 NG234 NI505 NL31 NO47 NP977 NR674 NU683 NZ64 OM968 PA507 PE51 PF689 PG675 PH63 PK92 PL48 PM508 PR1 PS970 PT351 PW680 PY595 QA974 RE262 RO40 RS381 RU7 RW250 SA966 SB677 SC248 SD249 SE46 SG65 SH290 SI386 SJ47 SK421 SL232 SM378 SN221 SO252 SR597 SS211 ST239 SV503 SX1 SY963 SZ268 TC1 TD235 TG228 TH66 TJ992 TK690 TL670 TM993 TN216 TO676 TR90 TT1 TV688 TW886 TZ255 UA380 UG256 US1 UY598 UZ998 VA39 VC1 VE58 VG1 VI1 VN84 VU678 WF681 WS685 XK383 YE967 YT262 ZA27 ZM260 ZW263';
 const IDEAS = ['SAP FICO','SAP MM','SAP SD','SAP ABAP','SAP S/4HANA','Java','Python','.NET','Full stack','Cloud','DevOps','Cybersecurity','Data analytics','Power BI','AI and machine learning','Software testing','Project management','Business analysis'];
 const VISAS = ['US citizen','Green card','H-1B','H-4 EAD','L-1','L-2','Green card EAD','F-1 OPT','F-1 STEM OPT','F-1 CPT','TN','E-3','O-1','Other EAD','Other visa','Prefer not to say'];
@@ -214,7 +217,17 @@ $('f').onsubmit = async e => {
 function finish(id, reward) {
   const link = PAGE + '?ref=' + id, first = $('name').value.trim().split(/\s+/)[0];
   $('hi').textContent = (reward === 'In review' ? 'Hurray, ' : 'Thank you, ') + first + '!'; $('won').hidden = reward !== 'In review'; $('once').hidden = reward !== 'Repeat sign-up'; $('link').textContent = link;
-  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent((paid ? 'Get $1 for joining the iO Alpha talent network! Add your skills and resume, and they pay once your profile is approved. Share it with your friends too: ' : 'I joined the iO Alpha talent network. Add your skills and resume here, and share it with your friends: ') + link + '\n\nFollow iO Alpha on LinkedIn: https://www.linkedin.com/company/ioalpha/');
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent((paid ? 'Join the iO Alpha talent network and get $1 once your profile is approved!' : 'I joined the iO Alpha talent network. Join me!') + '\n' + link + `
+
+What you get:
+✅ New job openings in the market, so you don't miss an opportunity
+✅ Where you stand in your market
+✅ The latest innovations in your field
+✅ Free webinars to build new skills
+
+Your complete transformation journey in the AI era. Add your skills and resume in about 3 minutes, and share this with your friends too!
+
+Follow iO Alpha on LinkedIn: https://www.linkedin.com/company/ioalpha/`);
   $('copy').onclick = async () => { try { await navigator.clipboard.writeText(link); $('copy').textContent = 'Link copied'; } catch { getSelection().selectAllChildren($('link')); } };
   $('f').reset(); skills.length = 0; drawSkills(); file.onchange(); ownCode = false; short(); $('other').hidden = $('visa-box').hidden = true; CHECKS.phone.reset(true); CHECKS.email.reset(true);
   $('ask').hidden = true; $('done').hidden = false; scrollTo(0, 0); $('hi').focus(); if (reward === 'In review') party();

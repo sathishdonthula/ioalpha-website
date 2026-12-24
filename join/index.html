@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Join the iO Alpha talent network</title>
+<meta name="description" content="Add your skills and resume to the iO Alpha talent network, and share it with friends anywhere in the world."><meta name="robots" content="noindex"><meta property="og:title" content="Join the iO Alpha talent network"><meta property="og:description" content="Add your skills and resume to the iO Alpha talent network, and share it with friends anywhere in the world."><meta property="og:url" content="https://www.ioalpha.io/join/"><meta property="og:image" content="https://www.ioalpha.io/og.png"><meta name="theme-color" content="#f5c518"><link rel="icon" type="image/png" href="/favicon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--y:#f5c518;--ink:#0f1115;--mut:#5b5f68;--line:#d9d6cd;--paper:#f7f6f3;--red:#b3261e;--ok:#1d6f62;--head:Sora,system-ui,sans-serif;--body:Manrope,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 var(--body);-webkit-text-size-adjust:100%;overflow-x:clip}
+h1,h2,p,ul,fieldset{margin:0;padding:0;border:0}ul{list-style:none}h1,h2{font-family:var(--head);font-weight:600;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.page{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:100vh}
+.side{background:var(--y);padding:36px clamp(24px,4.5vw,72px) 48px}
+.stick{position:sticky;top:36px;display:flex;flex-direction:column;min-height:calc(100vh - 84px)}
+.logo{display:flex;align-items:center;gap:12px;font:800 21px/1 var(--head);letter-spacing:-.03em;text-decoration:none;color:inherit}
+.logo i{font:800 25px/1 var(--head);display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--y);padding-bottom:4px}
+h1{font-size:clamp(38px,4.6vw,68px);line-height:1;letter-spacing:-.045em;margin:clamp(32px,7vh,84px) 0 20px}
+.side p{font-size:clamp(17px,1.35vw,20px);max-width:29em}
+.net{margin-top:auto;padding-top:28px;width:100%;max-width:520px}.net text{font:700 15px var(--head);text-anchor:middle}
+main{padding:clamp(32px,5vw,72px) clamp(20px,5vw,84px) 80px;max-width:760px}
+h2{font-size:clamp(26px,2.4vw,34px);line-height:1.1;letter-spacing:-.03em}
+.hint{color:var(--mut);font-size:15px;line-height:1.45}
+form{display:grid;gap:26px;margin-top:30px}
+.fld{display:grid;gap:7px}.fld>label:not(.tick),legend{font-weight:700;font-size:16px;padding:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px}.tel{display:grid;grid-template-columns:minmax(0,132px) minmax(0,1fr);gap:8px}
+input:disabled{opacity:.45}input:not([type=checkbox],[type=file]),select{font:17px var(--body);color:var(--ink);width:100%;min-height:54px;padding:12px 16px;border:1.5px solid #8b8f98;border-radius:14px;background:#fff}
+select{appearance:none;padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f1115' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/17px;text-overflow:ellipsis}
+[aria-invalid=true]{border-color:var(--red)!important;border-width:2px!important}.err{color:var(--red);font-weight:600;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{font:600 15px var(--body);color:var(--ink);min-height:44px;border-radius:99px;padding:6px 15px;cursor:pointer;border:1.5px solid var(--line);background:#fff}.chips button:hover{border-color:var(--ink)}
+#picked button{background:var(--y);border-color:var(--y)}#picked button::after{content:"\00d7";margin-left:9px;font-size:18px}
+.add{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}.add button{font:700 16px var(--body);color:var(--ink);border:0;border-radius:14px;padding:0 22px;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--line);cursor:pointer}
+.drop{position:relative;display:flex;align-items:center;gap:16px;padding:20px;border:1.5px dashed #8b8f98;border-radius:18px;background:var(--paper)}.drop.over{background:#fcf1c9;border-color:var(--ink)}.drop.has{border-style:solid;border-color:var(--ok)}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.drop:focus-within{outline:3px solid var(--ok);outline-offset:2px}.drop svg{width:34px;flex:none}.drop b{display:block;overflow-wrap:anywhere}.drop span{color:var(--mut);font-size:15px}
+.tick{display:grid;grid-template-columns:26px minmax(0,1fr);gap:14px;cursor:pointer;font-size:16px}.tick input{width:26px;height:26px;margin:0;accent-color:var(--ink)}
+.agree{display:grid;gap:18px;padding:24px;border-radius:20px;background:var(--paper)}
+details{font-size:15.5px}summary{cursor:pointer;font-weight:700;min-height:32px}details li{margin:8px 0 0 18px;list-style:disc}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:12px 30px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:700 18px/1.2 var(--body);text-decoration:none;cursor:pointer}.btn:hover{background:#343a45}.btn[disabled]{opacity:.4;cursor:not-allowed}.btn.y{background:var(--y);color:var(--ink)}.btn.y:hover{background:#eab90a}
+.otp:empty{display:none}.small{min-height:46px;font-size:16px;padding:8px 22px}.good{color:var(--ok);font-weight:700}.enter{display:grid;gap:8px}.again{justify-self:start;border:0;background:none;padding:0;min-height:44px;font:600 15px var(--body);color:var(--ink);text-decoration:underline;cursor:pointer}.again:disabled{color:var(--mut);text-decoration:none}
+.gift{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:26px;padding:18px 22px;border-radius:20px;background:var(--ink);color:#fff;max-width:520px;font-size:16px;line-height:1.45}.gift b{font:800 46px/1 var(--head);letter-spacing:-.05em;color:var(--y)}.gift strong{display:block;font-size:18px}.gift.big b{font-size:72px}.gift.big strong{font-size:21px;line-height:1.3;margin-bottom:6px}
+#party{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.trap{position:absolute;left:-9999px}
+.link{display:block;margin:28px 0 16px;padding:18px 20px;border-radius:16px;background:var(--paper);font-weight:700;overflow-wrap:anywhere}.row{display:flex;flex-wrap:wrap;gap:12px}
+#done h2{font-size:clamp(34px,4vw,56px);line-height:1.02;outline:0}#done p{margin-top:18px}
+@media(max-width:860px){.page{display:block}.side{padding:22px 20px 30px}.stick{position:static;min-height:0}h1{margin:30px 0 14px}.net{display:none}}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}.tel{grid-template-columns:112px minmax(0,1fr)}.agree{padding:20px 16px}#send{width:100%}}
+</style></head><body>
+<div class="page">
+<div class="side"><div class="stick">
+ <a class="logo" href="https://www.ioalpha.io/"><i aria-hidden="true">α</i>iO Alpha</a>
+ <h1>Good people know good people.</h1>
+ <p>Join the iO Alpha talent network. Tell us what you do well, and we will contact you when work fits your skills.</p>
+ <div class="gift" id="gift" hidden><b>$1</b><span><strong>Get 1 dollar for joining.</strong> We check every profile first, then pay genuine ones. One reward per person.</span></div>
+ <svg class="net" viewBox="0 0 520 330" aria-hidden="true"><g fill="none" stroke="#0f1115" stroke-width="3"><path d="M95 95 240 170 400 80M240 170 385 255M240 170 105 265"/></g>
+ <g fill="#fff"><circle cx="95" cy="95" r="56"/><circle cx="400" cy="80" r="66"/><circle cx="105" cy="265" r="50"/><circle cx="385" cy="255" r="58"/></g><circle cx="240" cy="170" r="72" fill="#0f1115"/>
+ <g fill="#0f1115"><text x="95" y="100">Java</text><text x="400" y="85">Finance</text><text x="105" y="270">Design</text><text x="385" y="260">Testing</text></g><text x="240" y="177" fill="#f5c518" style="font-size:22px">SAP</text></svg>
+</div></div>
+<main id="main">
+<div id="ask">
+ <h2>Your details</h2><p class="hint" style="margin-top:8px">It takes about three minutes. Please do not send passport numbers or copies.</p>
+ <form id="f" novalidate>
+  <div class="fld"><label for="name">Full name, as per passport</label><input id="name" autocomplete="name" maxlength="120"></div>
+  <div class="pair">
+   <div class="fld"><label for="country">Country you live in</label><select id="country" autocomplete="country"><option value="">Choose</option></select></div>
+   <div class="fld"><label for="city">City</label><input id="city" autocomplete="address-level2" maxlength="80"></div>
+  </div>
+  <div class="fld" id="visa-box" hidden><label for="visa">Visa type or work status in the US</label><select id="visa"><option value="">Choose</option></select></div>
+  <div class="fld"><label for="phone">Phone or WhatsApp number</label><div class="tel"><select id="code" aria-label="Country code"><option value="">Code</option></select><input id="phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20"></div>
+   <div class="otp" id="phone-otp"></div></div>
+  <div class="fld"><label for="email">Email</label><input id="email" type="email" autocomplete="email" maxlength="160"><div class="otp" id="email-otp"></div></div>
+  <div class="fld"><label for="skill">Your skills</label><span class="hint" id="skill-h">Type a skill and press Add, or tap a suggestion.</span>
+   <div class="chips" id="picked" aria-live="polite"></div>
+   <div class="add"><input id="skill" autocomplete="off" maxlength="50" aria-describedby="skill-h" placeholder="For example, SAP FICO"><button type="button" id="add">Add</button></div>
+   <div class="chips" id="ideas"></div></div>
+  <div class="fld"><label for="years">Years of work experience</label><select id="years"><option value="">Choose</option></select></div>
+  <div class="fld"><label for="employer">Current company or employer</label><select id="employer"><option value="">Choose</option></select><input id="other" autocomplete="organization" maxlength="100" aria-label="Your company name" placeholder="Write your company name" hidden></div>
+  <div class="fld"><label for="resume">Your latest resume</label>
+   <div class="drop" id="drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5M12.5 18v-6M9.8 14.5l2.7-2.7 2.7 2.7"/></svg><div><b id="fname">Choose your resume</b><span id="fsize">PDF or Word, up to 5 MB</span></div><input id="resume" type="file" accept=".pdf,.doc,.docx"></div></div>
+  <div class="agree">
+   <div class="fld"><label class="tick" for="consent"><input type="checkbox" id="consent"><span><b>I agree</b> that iO Alpha may keep my details and resume, and contact me about work. I am 18 or older.</span></label></div>
+   <label class="tick" for="share"><input type="checkbox" id="share"><span>iO Alpha may also share my profile with companies that are hiring. If you leave this empty, we will ask you each time.</span></label>
+   <details><summary>How we use your details</summary><ul><li>iO Alpha Technologies uses them only to match you with work.</li><li>They are stored in a private Google account that only our team can open.</li><li>We do not sell them, and joining is free.</li><li>To see, correct or delete them, write to <a href="mailto:admin@ioalpha.io">admin@ioalpha.io</a>. You can change your mind at any time.</li></ul></details>
+  </div>
+  <div class="trap" aria-hidden="true"><label>Website<input id="website" tabindex="-1" autocomplete="off"></label></div>
+  <div><p class="err" id="fail" role="alert" hidden style="margin-bottom:14px"></p><button class="btn" id="send">Join the network</button><p class="hint" id="wait" style="margin-top:12px"></p></div>
+ </form>
+</div>
+<div id="done" hidden>
+ <canvas id="party" aria-hidden="true"></canvas>
+ <h2 tabindex="-1" id="hi"></h2>
+ <div class="gift big" id="won" hidden><b>$1</b><span><strong>Your 1 dollar is being verified!</strong> We are checking your profile now, so hang tight. Once it is approved, we will contact you to pay it.</span></div>
+ <p id="once" hidden>You have joined before, so we saved this as your newest profile. The 1 dollar reward is paid once per person.</p>
+ <p>Your details are saved. We will contact you when work fits your skills.</p>
+ <h2 style="font-size:26px;margin-top:44px">Know someone good?</h2><p>Send them your personal link, so we know who invited them.</p>
+ <span class="link" id="link"></span>
+ <div class="row"><a class="btn y" id="wa" target="_blank" rel="noopener">Share on WhatsApp</a><button class="btn" id="copy" type="button">Copy link</button></div>
+ <h2 style="font-size:26px;margin-top:44px">Stay close to us</h2><p>Follow iO Alpha on LinkedIn, and like our posts if you enjoy them.</p>
+ <div class="row" style="margin-top:20px"><a class="btn" href="https://www.linkedin.com/company/ioalpha/" target="_blank" rel="noopener">Follow on LinkedIn</a></div>
+</div>
+</main></div>
+<script>
+{
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyQfEu2h8uMXoBDEEs2vviAfWmpZyYHAhjkPiUV3PF6up4FK6tt114FCxw1bHCydoMSzw/exec', PREVIEW = '' === 'yes', PAGE = 'https://www.ioalpha.io/join/', WORDING = '2026-12-24';
+const CODES = 'AD376 AE971 AF93 AG1 AI1 AL355 AM374 AO244 AR54 AS1 AT43 AU61 AW297 AX358 AZ994 BA387 BB1 BD880 BE32 BF226 BG359 BH973 BI257 BJ229 BL590 BM1 BN673 BO591 BQ599 BR55 BS1 BT975 BW267 BY375 BZ501 CA1 CC61 CD243 CF236 CG242 CH41 CI225 CK682 CL56 CM237 CN86 CO57 CR506 CU53 CV238 CW599 CX61 CY357 CZ420 DE49 DJ253 DK45 DM1 DO1 DZ213 EC593 EE372 EG20 EH212 ER291 ES34 ET251 FI358 FJ679 FK500 FM691 FO298 FR33 GA241 GB44 GD1 GE995 GF594 GG44 GH233 GI350 GL299 GM220 GN224 GP590 GQ240 GR30 GT502 GU1 GW245 GY592 HK852 HN504 HR385 HT509 HU36 ID62 IE353 IL972 IM44 IN91 IO246 IQ964 IR98 IS354 IT39 JE44 JM1 JO962 JP81 KE254 KG996 KH855 KI686 KM269 KN1 KP850 KR82 KW965 KY1 KZ7 LA856 LB961 LC1 LI423 LK94 LR231 LS266 LT370 LU352 LV371 LY218 MA212 MC377 MD373 ME382 MF590 MG261 MH692 MK389 ML223 MM95 MN976 MO853 MP1 MQ596 MR222 MS1 MT356 MU230 MV960 MW265 MX52 MY60 MZ258 NA264 NC687 NE227 NF672 NG234 NI505 NL31 NO47 NP977 NR674 NU683 NZ64 OM968 PA507 PE51 PF689 PG675 PH63 PK92 PL48 PM508 PR1 PS970 PT351 PW680 PY595 QA974 RE262 RO40 RS381 RU7 RW250 SA966 SB677 SC248 SD249 SE46 SG65 SH290 SI386 SJ47 SK421 SL232 SM378 SN221 SO252 SR597 SS211 ST239 SV503 SX1 SY963 SZ268 TC1 TD235 TG228 TH66 TJ992 TK690 TL670 TM993 TN216 TO676 TR90 TT1 TV688 TW886 TZ255 UA380 UG256 US1 UY598 UZ998 VA39 VC1 VE58 VG1 VI1 VN84 VU678 WF681 WS685 XK383 YE967 YT262 ZA27 ZM260 ZW263';
+const IDEAS = ['SAP FICO','SAP MM','SAP SD','SAP ABAP','SAP S/4HANA','Java','Python','.NET','Full stack','Cloud','DevOps','Cybersecurity','Data analytics','Power BI','AI and machine learning','Software testing','Project management','Business analysis'];
+const VISAS = ['US citizen','Green card','H-1B','H-4 EAD','L-1','L-2','Green card EAD','F-1 OPT','F-1 STEM OPT','F-1 CPT','TN','E-3','O-1','Other EAD','Other visa','Prefer not to say'];
+const FIRMS = ['Accenture','Amazon','Atos','Birlasoft','Capgemini','CGI','Cognizant','Deloitte','DXC Technology','EPAM','EY','Fujitsu','Genpact','Google','HCLTech','Hexaware','IBM','Infosys','KPMG','LTM (LTIMindtree)','Microsoft','Mphasis','NTT DATA','Oracle','Persistent Systems','PwC','SAP','TCS (Tata Consultancy Services)','Tech Mahindra','Virtusa','Wipro','Zensar'];
+const $ = id => document.getElementById(id), mk = (t, s, v) => { const o = document.createElement(t); o.textContent = s; if (v != null) o.value = v; return o; };
+let names; try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch { names = { of: c => c }; }
+const LANDS = CODES.split(' ').map(x => ({ iso: x.slice(0, 2), dial: x.slice(2), name: names.of(x.slice(0, 2)) })).sort((a, b) => a.name.localeCompare(b.name));
+for (const c of LANDS) { $('country').append(mk('option', c.name, c.iso)); $('code').append(mk('option', c.name + ' +' + c.dial, c.iso)); }
+$('years').append(mk('option', 'Less than 1', 0)); for (const v of VISAS) $('visa').append(mk('option', v, v)); for (const f of ['Not working now', ...FIRMS, 'Others']) $('employer').append(mk('option', f, f)); for (let i = 1; i <= 40; i++) $('years').append(mk('option', i === 40 ? '40 or more' : i, i));
+// The closed menu shows only the number; the open list also shows the country.
+const code = $('code'), short = () => { for (const o of code.options) if (o.value) { const c = LANDS.find(x => x.iso === o.value); o.textContent = (o.selected ? '' : c.name + ' ') + '+' + c.dial; } };
+let ownCode = false; code.onchange = () => { ownCode = true; short(); };
+const inUS = () => $('country').value === 'US';
+$('country').onchange = () => { $('visa-box').hidden = !inUS(); if (!ownCode) { code.value = $('country').value; short(); } };
+
+const skills = [];
+function drawSkills() {
+  $('picked').replaceChildren(...skills.map(s => { const b = mk('button', s); b.type = 'button'; b.setAttribute('aria-label', 'Remove ' + s); b.onclick = () => { skills.splice(skills.indexOf(s), 1); drawSkills(); $('skill').focus(); }; return b; }));
+  $('ideas').replaceChildren(...IDEAS.filter(s => !skills.some(x => x.toLowerCase() === s.toLowerCase())).map(s => { const b = mk('button', s); b.type = 'button'; b.onclick = () => addSkill(s); return b; }));
+}
+function addSkill(text) {
+  for (const s of text.split(/[,;\n]/).map(x => x.trim()).filter(Boolean)) if (skills.length < 25 && !skills.some(x => x.toLowerCase() === s.toLowerCase())) skills.push(s);
+  mark('skill', ''); drawSkills();
+}
+const typed = () => { addSkill($('skill').value); $('skill').value = ''; };
+$('add').onclick = () => { typed(); $('skill').focus(); };
+$('skill').onkeydown = e => { if (e.key === 'Enter' || e.key === ',') { e.preventDefault(); typed(); } };
+drawSkills();
+
+const file = $('resume'), drop = $('drop');
+file.onchange = () => { const x = file.files[0]; drop.classList.toggle('has', !!x); $('fname').textContent = x ? x.name : 'Choose your resume'; $('fsize').textContent = x ? (x.size / 1048576 < .1 ? Math.max(1, Math.round(x.size / 1024)) + ' KB' : (x.size / 1048576).toFixed(1) + ' MB') + '. Tap to change.' : 'PDF or Word, up to 5 MB'; mark('resume', x ? badFile(x) : ''); };
+drop.ondragover = () => drop.classList.add('over'); drop.ondragleave = drop.ondrop = () => drop.classList.remove('over');
+const badFile = x => !x ? 'Attach your latest resume.' : !/\.(pdf|docx?)$/i.test(x.name) ? 'Use a PDF or Word file.' : x.size > 5242880 ? 'This file is larger than 5 MB. Try saving it as a PDF.' : '';
+
+function mark(id, msg) {
+  const el = $(id), box = el.closest('.fld'); let p = box.querySelector('.err');
+  if (!msg) { p?.remove(); for (const x of box.querySelectorAll('[aria-invalid]')) x.removeAttribute('aria-invalid'); return true; }
+  if (!p) { p = mk('p', ''); p.className = 'err'; p.id = id + '-e'; box.append(p); }
+  p.textContent = msg; el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', p.id); return false;
+}
+$('f').addEventListener('input', e => { if (e.target.id && e.target.closest('.fld') && e.target !== file) mark(e.target.id === 'other' ? 'employer' : e.target.id, ''); });
+const digits = () => $('phone').value.replace(/\D/g, '');
+const RULES = {
+  name: () => $('name').value.trim().length < 2 && 'Enter your full name.', country: () => !$('country').value && 'Choose your country.', city: () => !$('city').value.trim() && 'Enter your city.',
+  visa: () => inUS() && !$('visa').value && 'Choose your visa type or work status.',
+  phone: skip => !code.value ? 'Choose your country code.' : digits().length < 4 || digits().length > 14 ? 'Enter your phone number.' : skip !== true && !CHECKS.phone.done() && 'Verify your number with the code we text you.', email: skip => !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('email').value.trim()) ? 'Enter a valid email address.' : skip !== true && !CHECKS.email.done() && 'Verify your email with the code we send you.',
+  skill: () => !skills.length && 'Add at least one skill.', years: () => $('years').value === '' && 'Choose your years of experience.', employer: () => !$('employer').value ? 'Choose your company. If it is not in the list, choose Others.' : $('employer').value === 'Others' && !$('other').value.trim() && 'Write your company name.', resume: () => badFile(file.files[0]), consent: () => !$('consent').checked && 'We need your permission to keep your details.' };
+
+// No headers and no upload progress: either one makes the browser ask Google first, which Google refuses.
+const call = async o => { if (PREVIEW) return o.action === 'checkCode' && o.code !== '123456' ? { ok: false, error: 'In this preview, use 123456.' } : { ok: true, pass: 'x', id: 'SAMPLE24', reward: 'In review' }; return (await fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(o) })).json(); };
+// Numbers are often typed with the country code already in them.
+function fullPhone() { let n = digits(); const dial = LANDS.find(c => c.iso === code.value).dial; if (/^\s*(\+|00)/.test($('phone').value)) { n = n.replace(/^00/, ''); if (n.startsWith(dial)) n = n.slice(dial.length); } return '+' + dial + ' ' + n; }
+const NONET = 'We could not connect. Check your connection and try again.';
+// A code check under a field. Changing the phone number or email asks for a new code.
+function codeCheck(id, value, ask) {
+  let pass = '', proved = '', on = true, timer;
+  const button = (text, cls, fn) => { const b = mk('button', text); b.type = 'button'; b.className = cls; b.onclick = fn; return b; };
+  const get = button(ask, 'btn y small', send), again = button('Send a new code', 'again', send), verify = button('Verify', '', check), hint = mk('label', ''), pin = mk('input', ''), good = mk('p', id === 'phone' ? 'Your number is verified.' : 'Your email is verified.');
+  pin.id = id + '-pin'; pin.inputMode = 'numeric'; pin.autocomplete = 'one-time-code'; pin.maxLength = 8; hint.htmlFor = pin.id; hint.className = 'hint'; good.className = 'good'; good.setAttribute('role', 'status');
+  const line = mk('div', ''), enter = mk('div', ''); line.className = 'add'; line.append(pin, verify); enter.className = 'enter'; enter.append(hint, line, again); $(id + '-otp').append(get, enter, good);
+  const show = step => { get.hidden = step !== 'get'; enter.hidden = step !== 'enter'; good.hidden = step !== 'good'; ready(); };
+  async function send() {
+    const wrong = RULES[id](true); if (wrong) { mark(id, wrong); $(id).focus(); return; }
+    const to = value(); get.disabled = again.disabled = true; let out; try { out = await call({ action: 'sendCode', kind: id, to }); } catch { out = { error: NONET }; }
+    get.disabled = false; if (!out.ok) { again.disabled = false; mark(id, out.error); return; }
+    mark(id, ''); hint.textContent = 'Enter the code we sent to ' + to + '.' + (PREVIEW ? ' In this preview, use 123456.' : id === 'email' ? ' Check your spam folder too.' : ''); show('enter'); pin.focus();
+    clearInterval(timer); let s = 30; timer = setInterval(() => { again.textContent = --s > 0 ? 'Send a new code in ' + s + ' seconds' : 'Send a new code'; if (s <= 0) { again.disabled = false; clearInterval(timer); } }, 1000);
+  }
+  async function check() {
+    const to = value(); verify.disabled = true; let out; try { out = await call({ action: 'checkCode', kind: id, to, code: pin.value.replace(/\D/g, '') }); } catch { out = { error: NONET }; }
+    verify.disabled = false; if (!out.ok) { mark(id, out.error); return; }
+    pass = out.pass; proved = to; mark(id, ''); show('good');
+  }
+  pin.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); check(); } };
+  const o = { pass: () => pass, done: () => !on || !!pass, turn: v => { on = v; $(id + '-otp').hidden = !v; ready(); }, reset: force => { if (!force && proved && !RULES[id](true) && proved === value()) return; pass = proved = pin.value = ''; show('get'); } };
+  $(id).addEventListener('input', () => o.reset()); setTimeout(() => show('get')); return o;
+}
+const CHECKS = {}; CHECKS.phone = codeCheck('phone', fullPhone, 'Text me a code'); CHECKS.email = codeCheck('email', () => $('email').value.trim().toLowerCase(), 'Email me a code');
+code.addEventListener('change', () => CHECKS.phone.reset()); $('country').addEventListener('change', () => CHECKS.phone.reset());
+let sending = false;
+function ready() {
+  const left = [['phone', 'phone number'], ['email', 'email']].filter(([k]) => !CHECKS[k].done()).map(x => x[1]);
+  $('send').disabled = sending || left.length > 0; $('wait').textContent = left.length ? 'Verify your ' + left.join(' and ') + ' to continue.' : '';
+}
+$('employer').onchange = () => { $('other').hidden = $('employer').value !== 'Others'; mark('employer', ''); if (!$('other').hidden) $('other').focus(); };
+$('gift').hidden = !PREVIEW;
+// The Google script says whether phone codes and the reward are on.
+if (!PREVIEW) fetch(ENDPOINT).then(r => r.json()).then(o => { CHECKS.phone.turn(!!o.otp); $('gift').hidden = !o.reward; }).catch(() => {});
+const read = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = no; r.readAsDataURL(f); });
+
+$('f').onsubmit = async e => {
+  e.preventDefault(); if ($('skill').value.trim()) typed();
+  const bad = Object.keys(RULES).filter(id => !mark(id, RULES[id]() || '')); $('fail').hidden = true;
+  if (bad.length) { $(bad[0]).focus(); return; }
+  const send = $('send'); sending = true; ready(); send.textContent = 'Sending your details';
+  try {
+    const land = id => LANDS.find(c => c.iso === $(id).value);
+    const out = await call({ name: $('name').value, email: $('email').value.trim(), phone: fullPhone(), phonePass: CHECKS.phone.pass(), emailPass: CHECKS.email.pass(), employer: $('employer').value === 'Others' ? $('other').value : $('employer').value, country: inUS() ? 'United States' : land('country').name, visa: inUS() ? $('visa').value : '', city: $('city').value, skills, years: $('years').value,
+      consent: true, share: $('share').checked, wording: WORDING, website: $('website').value, ref: new URLSearchParams(location.search).get('ref') || '', resume: { name: file.files[0].name, data: await read(file.files[0]) } });
+    if (out.needCode) { CHECKS[out.needCode].turn(true); CHECKS[out.needCode].reset(true); }
+    if (!out.ok) throw Object.assign(new Error(out.error), { shown: true });
+    finish(out.id, out.reward);
+  } catch (err) { $('fail').textContent = err.shown ? err.message : 'Your details were not sent. Check your connection and try again.'; $('fail').hidden = false; }
+  sending = false; ready(); send.textContent = 'Join the network';
+};
+function finish(id, reward) {
+  const link = PAGE + '?ref=' + id, first = $('name').value.trim().split(/\s+/)[0];
+  $('hi').textContent = (reward === 'In review' ? 'Hurray, ' : 'Thank you, ') + first + '!'; $('won').hidden = reward !== 'In review'; $('once').hidden = reward !== 'Repeat sign-up'; $('link').textContent = link;
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent('I joined the iO Alpha talent network. Add your skills and resume here, and share it with your friends: ' + link);
+  $('copy').onclick = async () => { try { await navigator.clipboard.writeText(link); $('copy').textContent = 'Link copied'; } catch { getSelection().selectAllChildren($('link')); } };
+  $('f').reset(); skills.length = 0; drawSkills(); file.onchange(); ownCode = false; short(); $('other').hidden = $('visa-box').hidden = true; CHECKS.phone.reset(true); CHECKS.email.reset(true);
+  $('ask').hidden = true; $('done').hidden = false; scrollTo(0, 0); $('hi').focus(); if (reward === 'In review') party();
+}
+function party() {
+  const c = $('party'), g = c.getContext('2d'); if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const w = c.width = innerWidth, h = c.height = innerHeight, t0 = performance.now();
+  const bits = Array.from({ length: 130 }, (_, i) => ({ x: Math.random() * w, y: -Math.random() * h * .6, v: 160 + Math.random() * 220, s: 6 + Math.random() * 8, r: Math.random() * 6, c: ['#f5c518', '#0f1115', '#54b9a6', '#e98a15'][i % 4] }));
+  (function draw(now) { const t = Math.max(0, now - t0) / 1000; g.clearRect(0, 0, w, h); if (t > 5) return;
+    for (const b of bits) { g.save(); g.translate(b.x + Math.sin(t * 2 + b.r) * 24, b.y + b.v * t); g.rotate(b.r + t * 3); g.fillStyle = b.c; g.fillRect(-b.s / 2, -b.s / 4, b.s, b.s / 2); g.restore(); } requestAnimationFrame(draw); })(t0);
+}
+}
+</script></body></html>
